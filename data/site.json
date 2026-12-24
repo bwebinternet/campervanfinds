@@ -1,0 +1,253 @@
+{
+ "site": {
+  "name": "Campervan Finds",
+  "url": "https://campervanfinds.com",
+  "sample": true,
+  "updated": "2026-12-24"
+ },
+ "categories": [
+  {
+   "slug": "power-solar",
+   "name": "Power & Solar",
+   "dek": "Panels, power stations and the cables in between.",
+   "image": "/img/power.jpg"
+  },
+  {
+   "slug": "van-kitchen",
+   "name": "Van Kitchen",
+   "dek": "Stoves, coolers and coffee that work in a 3-foot galley.",
+   "image": "/img/kitchen.jpg"
+  },
+  {
+   "slug": "sleep",
+   "name": "Sleep",
+   "dek": "Mattresses, bedding and blackout for real rest on the road.",
+   "image": "/img/sleep.jpg"
+  },
+  {
+   "slug": "outdoor-living",
+   "name": "Outdoor Living",
+   "dek": "Awnings, chairs and everything for camp outside the door.",
+   "image": "/img/outdoor-living.jpg"
+  },
+  {
+   "slug": "storage",
+   "name": "Storage",
+   "dek": "Bins, hooks and drawers that keep a small space calm.",
+   "image": "/img/storage.jpg"
+  }
+ ],
+ "guides": [
+  {
+   "slug": "sample-first-winter-trip",
+   "title": "The gear that makes a first winter van trip easy",
+   "dek": "Sample guide: what to pack when the nights drop below freezing.",
+   "category": "sleep",
+   "date": "2026-12-20",
+   "image": "/img/sleep.jpg",
+   "image_alt": "Van bed with wool blankets and a snowy mountain view",
+   "intro": [
+    "Sample text: this is a preview of a guide. Once the pipeline runs, every guide is written from real product data with links to the retailer.",
+    "Each pick says who it is for and why it earns its space in a small van."
+   ],
+   "picks": [
+    {
+     "name": "Sample product 1",
+     "brand": "Example Co.",
+     "why": "Sample entry: a short note on why this item earns its space in a van.",
+     "best_for": "Best overall",
+     "price": "$199",
+     "merchant": "Example Store",
+     "url": "https://example.com",
+     "image": null
+    },
+    {
+     "name": "Sample product 2",
+     "brand": "Example Co.",
+     "why": "Sample entry: a short note on why this item earns its space in a van.",
+     "best_for": "Best budget",
+     "price": "$59",
+     "merchant": "Example Store",
+     "url": "https://example.com",
+     "image": null
+    },
+    {
+     "name": "Sample product 3",
+     "brand": "Example Co.",
+     "why": "Sample entry: a short note on why this item earns its space in a van.",
+     "best_for": "Best for long trips",
+     "price": "$349",
+     "merchant": "Example Store",
+     "url": "https://example.com",
+     "image": null
+    },
+    {
+     "name": "Sample product 4",
+     "brand": "Example Co.",
+     "why": "Sample entry: a short note on why this item earns its space in a van.",
+     "best_for": "Best compact",
+     "price": "$89",
+     "merchant": "Example Store",
+     "url": "https://example.com",
+     "image": null
+    }
+   ]
+  },
+  {
+   "slug": "sample-off-grid-power",
+   "title": "Off-grid power without the guesswork",
+   "dek": "Sample guide: a simple solar setup for weekend trips.",
+   "category": "power-solar",
+   "date": "2026-12-18",
+   "image": "/img/power.jpg",
+   "image_alt": "Solar panels on a van roof in a pine forest",
+   "intro": [
+    "Sample text for the preview."
+   ],
+   "picks": [
+    {
+     "name": "Sample product 1",
+     "brand": "Example Co.",
+     "why": "Sample entry: a short note on why this item earns its space in a van.",
+     "best_for": "Best overall",
+     "price": "$199",
+     "merchant": "Example Store",
+     "url": "https://example.com",
+     "image": null
+    },
+    {
+     "name": "Sample product 2",
+     "brand": "Example Co.",
+     "why": "Sample entry: a short note on why this item earns its space in a van.",
+     "best_for": "Best budget",
+     "price": "$59",
+     "merchant": "Example Store",
+     "url": "https://example.com",
+     "image": null
+    },
+    {
+     "name": "Sample product 3",
+     "brand": "Example Co.",
+     "why": "Sample entry: a short note on why this item earns its space in a van.",
+     "best_for": "Best for long trips",
+     "price": "$349",
+     "merchant": "Example Store",
+     "url": "https://example.com",
+     "image": null
+    }
+   ]
+  },
+  {
+   "slug": "sample-galley-coffee",
+   "title": "Better coffee in a three-foot galley",
+   "dek": "Sample guide: brewers that survive washboard roads.",
+   "category": "van-kitchen",
+   "date": "2026-12-15",
+   "image": "/img/kitchen.jpg",
+   "image_alt": "Camp stove and percolator in a van door by a lake",
+   "intro": [
+    "Sample text for the preview."
+   ],
+   "picks": [
+    {
+     "name": "Sample product 1",
+     "brand": "Example Co.",
+     "why": "Sample entry: a short note on why this item earns its space in a van.",
+     "best_for": "Best overall",
+     "price": "$199",
+     "merchant": "Example Store",
+     "url": "https://example.com",
+     "image": null
+    },
+    {
+     "name": "Sample product 2",
+     "brand": "Example Co.",
+     "why": "Sample entry: a short note on why this item earns its space in a van.",
+     "best_for": "Best budget",
+     "price": "$59",
+     "merchant": "Example Store",
+     "url": "https://example.com",
+     "image": null
+    },
+    {
+     "name": "Sample product 3",
+     "brand": "Example Co.",
+     "why": "Sample entry: a short note on why this item earns its space in a van.",
+     "best_for": "Best for long trips",
+     "price": "$349",
+     "merchant": "Example Store",
+     "url": "https://example.com",
+     "image": null
+    }
+   ]
+  },
+  {
+   "slug": "sample-camp-chairs",
+   "title": "Camp chairs you will actually want to sit in",
+   "dek": "Sample guide: packable chairs for long evenings by the van.",
+   "category": "outdoor-living",
+   "date": "2026-12-12",
+   "image": "/img/outdoor-living.jpg",
+   "image_alt": "Van with awning and two chairs beside a lake",
+   "intro": [
+    "Sample text for the preview."
+   ],
+   "picks": [
+    {
+     "name": "Sample product 1",
+     "brand": "Example Co.",
+     "why": "Sample entry: a short note on why this item earns its space in a van.",
+     "best_for": "Best overall",
+     "price": "$199",
+     "merchant": "Example Store",
+     "url": "https://example.com",
+     "image": null
+    },
+    {
+     "name": "Sample product 2",
+     "brand": "Example Co.",
+     "why": "Sample entry: a short note on why this item earns its space in a van.",
+     "best_for": "Best budget",
+     "price": "$59",
+     "merchant": "Example Store",
+     "url": "https://example.com",
+     "image": null
+    }
+   ]
+  },
+  {
+   "slug": "sample-small-space-storage",
+   "title": "Storage that keeps a small van calm",
+   "dek": "Sample guide: bins, hooks and drawers that stay put.",
+   "category": "storage",
+   "date": "2026-12-10",
+   "image": "/img/storage.jpg",
+   "image_alt": "Organized drawers and hooks inside a van",
+   "intro": [
+    "Sample text for the preview."
+   ],
+   "picks": [
+    {
+     "name": "Sample product 1",
+     "brand": "Example Co.",
+     "why": "Sample entry: a short note on why this item earns its space in a van.",
+     "best_for": "Best overall",
+     "price": "$199",
+     "merchant": "Example Store",
+     "url": "https://example.com",
+     "image": null
+    },
+    {
+     "name": "Sample product 2",
+     "brand": "Example Co.",
+     "why": "Sample entry: a short note on why this item earns its space in a van.",
+     "best_for": "Best budget",
+     "price": "$59",
+     "merchant": "Example Store",
+     "url": "https://example.com",
+     "image": null
+    }
+   ]
+  }
+ ]
+}

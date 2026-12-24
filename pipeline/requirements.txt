@@ -1,0 +1,4 @@
+requests
+anthropic
+json-repair
+Pillow
