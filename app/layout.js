@@ -11,6 +11,7 @@ export const metadata = {
   description: 'Hand-picked campervan and RV gear for power, kitchen, sleep, storage and life outside the van – guides with clear picks and honest notes.',
   openGraph: { siteName: 'Campervan Finds', locale: 'en_US', type: 'website' },
   twitter: { card: 'summary_large_image' },
+  other: { 'p:domain_verify': 'ef9db280be29a801b9822761239e7760' },
 };
 
 const Logo = () => <a className="logo" href="/">Campervan<span>/</span>Finds</a>;
