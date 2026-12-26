@@ -9,6 +9,9 @@
 #   SERPAPI_KEY       – Produkte aus Google Shopping (USA) und echte Händler-Links
 #   HF_API_KEY        – Titelfotos über Higgsfield (ohne Schlüssel wird das Kategoriefoto genommen)
 # Optional als Variable: AMAZON_TAG (Standard: campervanfinds-20)
+#
+# Social: Pins landen in /feeds/pinterest/<pinnwand>.xml (Pinterest veröffentlicht per RSS automatisch),
+# Instagram-Karussells in /ig/day/<datum>.json (Make holt sie täglich ab und postet).
 
 name: Inhalte erzeugen
 
@@ -66,6 +69,15 @@ jobs:
         working-directory: pipeline
         run: python3 fix_images.py
 
+      - name: Kleine Produktfotos in voller Größe holen
+        working-directory: pipeline
+        continue-on-error: true
+        run: python3 hires_photos.py
+
+      - name: Pinterest-Pins und Instagram-Karussells erzeugen
+        working-directory: pipeline
+        run: python3 make_pins.py && python3 make_carousel.py && python3 plan_instagram.py
+
       - name: Seite testweise bauen
         run: |
           npm ci --no-audit --no-fund
@@ -75,7 +87,7 @@ jobs:
         run: |
           git config user.name "campervanfinds-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add -A data/site.json pipeline/data public/img
+          git add -A data/site.json pipeline/data public/img public/pins public/ig
           if git diff --cached --quiet; then echo "Nichts Neues."; exit 0; fi
           git commit -m "Neue Guides $(date +%Y-%m-%d)"
           git pull --rebase

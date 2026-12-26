@@ -143,12 +143,24 @@ def find_product(query, used):
     return from_shopping(query, used)
 
 
+def full_size(url):
+    """Amazon thumbnails carry a size token (._AC_UL320_.jpg); without it the CDN serves the full photo."""
+    return re.sub(r"\._[A-Z0-9_,]+_(\.[a-z]+)$", r"\1", url or "")
+
+
 def save_photo(url, path):
+    for u in dict.fromkeys([full_size(url), url]):
+        if u and _save(u, path):
+            return True
+    return False
+
+
+def _save(url, path):
     try:
         img = Image.open(io.BytesIO(requests.get(url, timeout=30).content)).convert("RGBA")
         bg = Image.new("RGBA", img.size, (255, 255, 255, 255))
         img = Image.alpha_composite(bg, img).convert("RGB")
-        img.thumbnail((800, 800))
+        img.thumbnail((1200, 1200))
         path.parent.mkdir(parents=True, exist_ok=True)
         img.save(path, "JPEG", quality=85)
         return True
