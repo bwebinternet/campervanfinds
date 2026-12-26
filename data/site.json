@@ -2,8 +2,13 @@
  "site": {
   "name": "Campervan Finds",
   "url": "https://campervanfinds.com",
-  "sample": true,
-  "updated": "2026-12-24"
+  "sample": false,
+  "updated": "2026-12-26",
+  "topics_done": [
+   "best 12V fridge for a camper van",
+   "best mattress topper for a van bed",
+   "best portable power station for van life"
+  ]
  },
  "categories": [
   {
@@ -39,213 +44,338 @@
  ],
  "guides": [
   {
-   "slug": "sample-first-winter-trip",
-   "title": "The gear that makes a first winter van trip easy",
-   "dek": "Sample guide: what to pack when the nights drop below freezing.",
-   "category": "sleep",
-   "date": "2026-12-20",
-   "image": "/img/sleep.jpg",
-   "image_alt": "Van bed with wool blankets and a snowy mountain view",
-   "intro": [
-    "Sample text: this is a preview of a guide. Once the pipeline runs, every guide is written from real product data with links to the retailer.",
-    "Each pick says who it is for and why it earns its space in a small van."
-   ],
-   "picks": [
-    {
-     "name": "Sample product 1",
-     "brand": "Example Co.",
-     "why": "Sample entry: a short note on why this item earns its space in a van.",
-     "best_for": "Best overall",
-     "price": "$199",
-     "merchant": "Example Store",
-     "url": "https://example.com",
-     "image": null
-    },
-    {
-     "name": "Sample product 2",
-     "brand": "Example Co.",
-     "why": "Sample entry: a short note on why this item earns its space in a van.",
-     "best_for": "Best budget",
-     "price": "$59",
-     "merchant": "Example Store",
-     "url": "https://example.com",
-     "image": null
-    },
-    {
-     "name": "Sample product 3",
-     "brand": "Example Co.",
-     "why": "Sample entry: a short note on why this item earns its space in a van.",
-     "best_for": "Best for long trips",
-     "price": "$349",
-     "merchant": "Example Store",
-     "url": "https://example.com",
-     "image": null
-    },
-    {
-     "name": "Sample product 4",
-     "brand": "Example Co.",
-     "why": "Sample entry: a short note on why this item earns its space in a van.",
-     "best_for": "Best compact",
-     "price": "$89",
-     "merchant": "Example Store",
-     "url": "https://example.com",
-     "image": null
-    }
-   ]
-  },
-  {
-   "slug": "sample-off-grid-power",
-   "title": "Off-grid power without the guesswork",
-   "dek": "Sample guide: a simple solar setup for weekend trips.",
+   "slug": "best-portable-power-station-van-life",
+   "title": "Best Portable Power Stations for Van Life, by Use Case",
+   "dek": "From weekend trips to full-time off-grid living, here is how to size, mount, and charge a portable power station in a van.",
    "category": "power-solar",
-   "date": "2026-12-18",
-   "image": "/img/power.jpg",
-   "image_alt": "Solar panels on a van roof in a pine forest",
+   "date": "2026-12-26",
+   "image": "/img/guides/best-portable-power-station-van-life.jpg",
+   "image_alt": "Camper van with a solar panel and portable power station at a Utah desert overlook",
    "intro": [
-    "Sample text for the preview."
+    "Power is the first thing that goes wrong in a van. The fridge runs all night, the laptop needs charging by noon, and a cloudy afternoon in the mountains leaves the battery near empty. A portable power station promises a simple fix, but the wrong one is either too small to get through a night or too heavy to carry out of a cramped cargo area.",
+    "Start with your daily watt-hours. Add up the fridge, fans, lights, phones, laptop, and any cooking or heating gear, then leave a buffer. Next, check the inverter's output rating against your biggest single load, such as an induction cooktop, blender, or hair dryer. Battery chemistry matters for longevity, and so does how quickly the unit recharges from solar, from the vehicle while driving, and from shore power.",
+    "Then think about the van itself. Weight and footprint decide where the unit can sit and how securely you can strap or bolt it down. Fan noise matters when you sleep a few feet away. Cold-weather charging limits matter if you chase snow. Passthrough charging, a built-in MPPT controller, and expandable batteries decide whether the unit can grow with your setup."
    ],
    "picks": [
     {
-     "name": "Sample product 1",
-     "brand": "Example Co.",
-     "why": "Sample entry: a short note on why this item earns its space in a van.",
+     "name": "Jackery Explorer 1000 v2 Portable Power Station",
+     "brand": "Jackery",
+     "why": "The Explorer 1000 v2 has a 4.6 rating across 1,500 reviews, one of the larger review pools in this guide, which makes it a safe all-rounder pick. At $559.00 it sits in the middle of the price range, which suits a van that needs more than a basic battery without a full off-grid budget. Its 1000-class size is a general fit for running small van essentials, though check the full specs against your own setup.",
      "best_for": "Best overall",
-     "price": "$199",
-     "merchant": "Example Store",
-     "url": "https://example.com",
-     "image": null
+     "price": "$559.00",
+     "merchant": "Home Outlet Direct",
+     "url": "https://homeoutletdirect.com/products/jackery-portable-power-station-explorer-1000-v2?variant=68097318387886&country=US&currency=USD&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&srsltid=AY6E963Wym6tMy6ZXJT58Ag4wHCIWEM7GA6GYE-afaFlSC7bcm9KSGW8G5I",
+     "image": "/img/products/best-portable-power-station-van-life-1.jpg",
+     "rating": 4.6,
+     "reviews": 1500
     },
     {
-     "name": "Sample product 2",
-     "brand": "Example Co.",
-     "why": "Sample entry: a short note on why this item earns its space in a van.",
+     "name": "Anker SOLIX C300 DC Power Bank Station",
+     "brand": "Anker",
+     "why": "The C300 DC is listed as a power bank station, which suggests a compact format that suits short trips where you don't need to power much. It has a 4.7 rating from 300 reviews and costs $384.74. Compact gear is easier to stow in a van, but this listing comes from a third-party eBay seller, so confirm the seller's return terms before buying.",
+     "best_for": "Best for weekend trips",
+     "price": "$384.74",
+     "merchant": "eBay - meryemeticaret",
+     "url": "https://www.ebay.com/itm/168850195157?chn=ps&mkevt=1&mkcid=28&google_free_listing_action=view_item&srsltid=AY6E961uqHH-BXT7xFdUcnl62SbNbCQSN7sW9O-9zDlz1SmHXRrKWeji59s",
+     "image": "/img/products/best-portable-power-station-van-life-2.jpg",
+     "rating": 4.7,
+     "reviews": 300
+    },
+    {
+     "name": "Jackery Explorer 2000 v2 Portable Power Station",
+     "brand": "Jackery",
+     "why": "The Explorer 2000 v2 is a step up from Jackery's 1000 v2 in the same line, which fits full-time living where you draw power every day. It is rated 4.6 across 983 reviews and costs $999.00. A larger unit like this is a reasonable base for a long-term van setup, but it will take up more space and weigh more than smaller units.",
+     "best_for": "Best for full-time off-grid living",
+     "price": "$999.00",
+     "merchant": "Inverters R US",
+     "url": "https://invertersrus.com/product/jackery-explorer-2000-v2-portable-power-station-2200w-2042wh/?attribute_package=Power+Station+Only&srsltid=AY6E960_hKPS3UlNNOE4yCnPaLAXpaDoOnEgpFFHM27qmKkwBiyWOXocDsc",
+     "image": "/img/products/best-portable-power-station-van-life-3.jpg",
+     "rating": 4.6,
+     "reviews": 983
+    },
+    {
+     "name": "GOOLOO A3 Jump Starter with Air Compressor",
+     "brand": "GOOLOO",
+     "why": "This is a jump starter with a built-in air compressor, not a full portable power station, so it is a different kind of product from the others here. It is rated 4.4 from 412 reviews and costs $119.62 after a 12% discount. The listing doesn't give any driving-recharge details, so check how it charges before counting on it for that. It could still be useful in a van as a backup for a dead starter battery and for topping up tires.",
+     "best_for": "Best for fast driving recharge",
+     "price": "$119.62",
+     "merchant": "eBay - excellentpower",
+     "url": "https://www.ebay.com/itm/147554262941?chn=ps&mkevt=1&mkcid=28&google_free_listing_action=view_item&srsltid=AY6E963ERbd8cG8P7Kq7VLltsCRZcnFr0NqvCSnfb7Pe_BtzOOhc54l-LTw",
+     "image": "/img/products/best-portable-power-station-van-life-4.jpg",
+     "rating": 4.4,
+     "reviews": 412
+    },
+    {
+     "name": "Goal Zero Yeti 500X Portable Power Station",
+     "brand": "Goal Zero",
+     "why": "The Yeti 500X comes from Goal Zero, a name familiar to outdoor and overlanding buyers, and is rated 4.5 across 296 reviews. At $545.70 it is a mid-priced option for people who need to keep a laptop and phone running while working from the van. The listing gives no output or capacity details, so confirm that it covers your laptop and work gear before buying.",
+     "best_for": "Best for remote work",
+     "price": "$545.70",
+     "merchant": "Adventure Rig Shop",
+     "url": "https://adventurerigshop.com/products/goal-zero-yeti-500x?variant=44862931271956&country=US&currency=USD&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&srsltid=AY6E961qd0bEB_Pxzz7rxEHafLWlgMKFaeiH2QGPlYIdW-Q11BK5To83RnU",
+     "image": "/img/products/best-portable-power-station-van-life-5.jpg",
+     "rating": 4.5,
+     "reviews": 296
+    },
+    {
+     "name": "Jackery HomePower 3000 with Two SolarSaga 200W Panels",
+     "brand": "Jackery",
+     "why": "This is a bundle of the HomePower 3000 and two SolarSaga 200W panels, so it comes ready to recharge from the sun. The HomePower 3000 name points to a high-output unit, which suits heavier loads like cooking appliances. It is rated 4.5 across 435 reviews and costs $2,149.00 after a 16% discount. It is the most expensive pick here, and a larger system like this needs more space and weight capacity in the van.",
+     "best_for": "Best for cooking and high-wattage appliances",
+     "price": "$2,149.00",
+     "merchant": "Green Vista Living",
+     "url": "https://greenvistaliving.com/products/jackery-solar-generator-homepower-3000?currency=USD&country=US&variant=46840075682018&utm_source=google&utm_medium=cpc&utm_campaign=Google%20Shopping&stkn=58e6b4348b7c&srsltid=AY6E963IwGaggBUqZuvH32n2jmhaW9qOgBzNwg4UfE3j85e52DNfFdZTSU0",
+     "image": "/img/products/best-portable-power-station-van-life-6.jpg",
+     "rating": 4.5,
+     "reviews": 435
+    },
+    {
+     "name": "BLUETTI Elite 200 V2 with 350W Solar Panel",
+     "brand": "BLUETTI",
+     "why": "This bundle pairs the Elite 200 V2 with a 350W solar panel, and it is sold by BluettiPower Official. It is rated 4.7 across 1,100 reviews and costs $949.00 after a 5% discount. The listing doesn't mention cold-weather performance, so check the manufacturer's low-temperature specs. Winter days are shorter and the sun is weaker, so having solar in the bundle is a bonus but not something to rely on alone.",
+     "best_for": "Best for winter camping",
+     "price": "$949.00",
+     "merchant": "BluettiPower Official",
+     "url": "https://www.bluettipower.com/products/elite-200-v2-portable-power-station?id=672b33c5cb578dfba5143ca1&variant=46252054544603&srsltid=AY6E962_tvVMfdsviE_BNvR2M2li9hPbsCHaBFu7LBG9kJawW7AwGp_l5hU",
+     "image": "/img/products/best-portable-power-station-van-life-7.jpg",
+     "rating": 4.7,
+     "reviews": 1100
+    },
+    {
+     "name": "Ctolity 500W 346Wh LiFePO4 Power Station",
+     "brand": "Ctolity",
+     "why": "At $169.99 this is the cheapest unit in the guide, and it has a 4.8 rating from 276 reviews. The title lists 346Wh of LiFePO4 battery capacity, 8 outputs, 150W fast charging, wireless charging and UPS backup, which is a lot of features for a small, low-cost unit. Its capacity suits light loads like phones, lights and a laptop rather than heavy appliances.",
      "best_for": "Best budget",
-     "price": "$59",
-     "merchant": "Example Store",
-     "url": "https://example.com",
-     "image": null
-    },
-    {
-     "name": "Sample product 3",
-     "brand": "Example Co.",
-     "why": "Sample entry: a short note on why this item earns its space in a van.",
-     "best_for": "Best for long trips",
-     "price": "$349",
-     "merchant": "Example Store",
-     "url": "https://example.com",
-     "image": null
+     "price": "$169.99",
+     "merchant": "Walmart - CTOLITY",
+     "url": "https://www.walmart.com/ip/CTOLITY-500W-Portable-Power-Station-346Wh-Blue-LiFePO4-Solar-Generator-8-Outputs-150W-Fast-Charging-Wireless-UPS-Battery-Backup-Camping-RV-Home/21176118952?wmlspartner=wlpa&selectedSellerId=103101407&veh=seo_fpl&cn=google",
+     "image": "/img/products/best-portable-power-station-van-life-8.jpg",
+     "rating": 4.8,
+     "reviews": 276
     }
    ]
   },
   {
-   "slug": "sample-galley-coffee",
-   "title": "Better coffee in a three-foot galley",
-   "dek": "Sample guide: brewers that survive washboard roads.",
+   "slug": "best-12v-fridge-camper-van",
+   "title": "How to Choose the Best 12V Fridge for Your Camper Van",
+   "dek": "Compressor or cooler, chest or drawer: what size, power draw, and mounting really matter when keeping food cold on the road.",
    "category": "van-kitchen",
-   "date": "2026-12-15",
-   "image": "/img/kitchen.jpg",
-   "image_alt": "Camp stove and percolator in a van door by a lake",
+   "date": "2026-12-26",
+   "image": "/img/guides/best-12v-fridge-camper-van.jpg",
+   "image_alt": "Camper van with open side door showing a built-in fridge at a red rock campsite in Utah",
    "intro": [
-    "Sample text for the preview."
+    "A warm fridge ruins a trip quietly. Ice melts, leftovers go questionable, and the cooler you thought would last the weekend is a soggy mess by Saturday afternoon. A 12V fridge solves that, but only if it fits your van, your battery, and the way you actually travel.",
+    "Start with size and shape. Capacity is listed in quarts or liters, but what counts is how it fits your layout: a chest model needs open space above it, while a drawer or upright unit needs a cutout and secure slides. Weight matters too, since a full fridge is heavy and must be strapped or bolted down properly so it doesn't move under hard braking.",
+    "Then look at power. Compressor fridges sip electricity in cycles, while thermoelectric coolers run constantly and struggle in hot weather. Check the amps drawn, low-voltage cutoff settings, and how loud the compressor is when you're trying to sleep a few feet away. If you camp in summer heat or winter cold, insulation, ventilation space, and dual-zone options deserve a closer look."
    ],
    "picks": [
     {
-     "name": "Sample product 1",
-     "brand": "Example Co.",
-     "why": "Sample entry: a short note on why this item earns its space in a van.",
+     "name": "VEVOR Portable Car Refrigerator Freezer, Single Zone",
+     "brand": "VEVOR",
+     "why": "It has the highest rating in this lineup at 4.9 stars across 1,300 reviews, which is a strong sign of consistent satisfaction. It's a compressor fridge/freezer with a single zone, which keeps van use simple. At $290.56 (64% off on TikTok Shop), it's good value for an all-rounder.",
      "best_for": "Best overall",
-     "price": "$199",
-     "merchant": "Example Store",
-     "url": "https://example.com",
-     "image": null
+     "price": "$290.56",
+     "merchant": "TikTok Shop",
+     "url": "https://shop.tiktok.com/us/pdp/vevor-45l-portable-car-home-refrigerator-dual-zone-design/1731836990498968090",
+     "image": "/img/products/best-12v-fridge-camper-van-1.jpg",
+     "rating": 4.9,
+     "reviews": 1300
     },
     {
-     "name": "Sample product 2",
-     "brand": "Example Co.",
-     "why": "Sample entry: a short note on why this item earns its space in a van.",
+     "name": "BougeRV 12V 30 Quart Portable Fridge",
+     "brand": "BougeRV",
+     "why": "At $215.69, it's the lowest-priced fridge in this guide, which leaves more of your van-build budget for batteries and wiring. It still holds a solid 4.7 stars across 308 reviews. The 30-quart size is a sensible starting point for one or two people.",
      "best_for": "Best budget",
-     "price": "$59",
-     "merchant": "Example Store",
-     "url": "https://example.com",
-     "image": null
+     "price": "$215.69",
+     "merchant": "TikTok Shop",
+     "url": "https://shop.tiktok.com/us/pdp/portable-electric-cooler-freezer-30qt-12v-camping-road-trip/1732524318956556765",
+     "image": "/img/products/best-12v-fridge-camper-van-2.jpg",
+     "rating": 4.7,
+     "reviews": 308
     },
     {
-     "name": "Sample product 3",
-     "brand": "Example Co.",
-     "why": "Sample entry: a short note on why this item earns its space in a van.",
-     "best_for": "Best for long trips",
-     "price": "$349",
-     "merchant": "Example Store",
-     "url": "https://example.com",
-     "image": null
+     "name": "20L 12V/24V Portable Compressor Car Fridge",
+     "brand": null,
+     "why": "The 20L size suits small vans, where floor and cabinet space is tight. It runs on 12V/24V DC and 110-240V AC, so you can power it from the van's system or from a plug at home or a campsite. It's rated 4.8 stars across 1,100 reviews and costs $305.00.",
+     "best_for": "Best for small vans",
+     "price": "$305.00",
+     "merchant": "TikTok Shop",
+     "url": "https://shop.tiktok.com/us/pdp/vevor-20l-portable-car-cooler-12v-24v-dc-ac-compact/1732704661386334242",
+     "image": "/img/products/best-12v-fridge-camper-van-3.jpg",
+     "rating": 4.8,
+     "reviews": 1100
+    },
+    {
+     "name": "VEVOR Portable Electric Car Refrigerator, 12/24V",
+     "brand": "VEVOR",
+     "why": "It's rated 4.8 stars across 466 reviews and costs $279.90 (15% off) when bought direct from VEVOR. The adjustable 12/24V DC operation suits vehicle power on long drives. The listing doesn't state capacity, so check that against your family's size before buying.",
+     "best_for": "Best for families and long trips",
+     "price": "$279.90",
+     "merchant": "VEVOR",
+     "url": "https://www.vevor.com/car-refrigerator-c_10723/12-volt-car-refrigerator-portable-freezer-63-4qt-electric-cooler-for-camping-p_010304120350?adp=gmc&srsltid=AY6E962VIMCTO-VVsvuD3eMtKUvwXpGg9ZQMm9bXK4fDwJyJ0dLGssdUQM8",
+     "image": "/img/products/best-12v-fridge-camper-van-4.jpg",
+     "rating": 4.8,
+     "reviews": 466
+    },
+    {
+     "name": "VEVOR 50L Dual Zone Portable Car Fridge Freezer",
+     "brand": "VEVOR",
+     "why": "The 50 L (52.8 QT) capacity and dual-zone design give you room to keep fridge and freezer items at separate temperatures, which helps on longer trips. It has a 4.8 rating from 1,200 reviews and costs $319.20 at Best Buy, so buying from a major retailer should make returns or support easier.",
+     "best_for": "Best dual-zone",
+     "price": "$319.20",
+     "merchant": "Best Buy",
+     "url": "https://www.bestbuy.com/product/vevor-portable-car-refrigerator-12-volt-car-refrigerator-fridge-50-l-52-8-qt-dual-zone-portable-freezer-black/JJGHKZKWCL/sku/10358397?ref=212&loc=marketplace",
+     "image": "/img/products/best-12v-fridge-camper-van-5.jpg",
+     "rating": 4.8,
+     "reviews": 1200
+    },
+    {
+     "name": "Bodegacooler 32.8QT Car Drawer Refrigerator",
+     "brand": "Bodegacooler",
+     "why": "A drawer-style fridge can be built into a vehicle layout, so it fits better than a loose cooler in a van with a fixed cabinet or storage setup. It's $313.49 (45% off) with 32.8 quarts of space. Its 4.2 rating comes from only 33 reviews, so the track record is thinner than the others here.",
+     "best_for": "Best built-in drawer fridge",
+     "price": "$313.49",
+     "merchant": "bodegacooler",
+     "url": "https://www.bodegacooler.com/products/car-drawer-refrigerator-32-8qt?srsltid=AY6E960WahE5unzK2jZbueaYmito1UmLOfXAph8kd4aPBdzbDy9Gw9qJAEM",
+     "image": "/img/products/best-12v-fridge-camper-van-6.jpg",
+     "rating": 4.2,
+     "reviews": 33
+    },
+    {
+     "name": "BougeRV 42 Quart Portable Fridge/Freezer",
+     "brand": "BougeRV",
+     "why": "This is our pick if power use matters to you, but the listing doesn't give wattage or amp-draw figures, so check the manufacturer's specs against your battery capacity. It offers 42 quarts of fridge/freezer space for $249.99 (21% off). It's rated 4.8 stars, though from only 85 reviews.",
+     "best_for": "Best low power draw",
+     "price": "$249.99",
+     "merchant": "BougeRV.com",
+     "url": "https://www.bougerv.com/products/low-wattage-fridge?currency=USD&country=US&variant=44563061932248&utm_source=google&utm_medium=cpc&utm_campaign=Google%20Shopping&stkn=d44ecb1d4397&srsltid=AY6E963AZ0hkyNbVtKQMsXu5eKOycGYgoP4uDOnIGigXjcDdKD5t0-aeuQw",
+     "image": "/img/products/best-12v-fridge-camper-van-7.jpg",
+     "rating": 4.8,
+     "reviews": 85
+    },
+    {
+     "name": "Igloo Thermoelectric Cooler & Warmer, 12V",
+     "brand": "Igloo",
+     "why": "Thermoelectric coolers are generally a simpler, lower-cost option for shorter trips, and this one can also warm food, which is handy for a weekend away. It's rated 4.4 stars across 164 reviews and costs $286.54. It's sold by a third-party eBay seller, so confirm the seller's return terms.",
+     "best_for": "Best for weekend trips",
+     "price": "$286.54",
+     "merchant": "eBay - johnmarketing35",
+     "url": "https://www.ebay.com/itm/147507469964?chn=ps&mkevt=1&mkcid=28&google_free_listing_action=view_item&srsltid=AY6E9605y79xYm97KibKIFlpc0JKNey_-Ma4F4JPon5d3R2m9L0otkFHbiw",
+     "image": "/img/products/best-12v-fridge-camper-van-8.jpg",
+     "rating": 4.4,
+     "reviews": 164
     }
    ]
   },
   {
-   "slug": "sample-camp-chairs",
-   "title": "Camp chairs you will actually want to sit in",
-   "dek": "Sample guide: packable chairs for long evenings by the van.",
-   "category": "outdoor-living",
-   "date": "2026-12-12",
-   "image": "/img/outdoor-living.jpg",
-   "image_alt": "Van with awning and two chairs beside a lake",
+   "slug": "best-mattress-topper-van-bed",
+   "title": "Best Mattress Toppers for a Van Bed, by Van Type",
+   "dek": "Van beds are short, odd-shaped, and often damp, so the right topper depends on your foam, your climate, and your storage.",
+   "category": "sleep",
+   "date": "2026-12-26",
+   "image": "/img/guides/best-mattress-topper-van-bed.jpg",
+   "image_alt": "Camper van with rear doors open showing a made bed at sunrise near the Alabama Hills",
    "intro": [
-    "Sample text for the preview."
+    "Most van beds start as a thin slab of foam on a plywood platform, and that is rarely enough. Seams, wheel wells, and cushion gaps show up at 2 a.m. A good topper smooths those out and adds pressure relief. It also has to survive condensation, cold nights, and daily folding or stowing.",
+    "Thickness is the first trade-off. Three or four inches changes how a bed feels, but it also eats headroom in low-roof vans and makes a convertible bench harder to fold. Material matters just as much. Memory foam sleeps warm and gets stiff in the cold. Latex and gel-infused foams stay more even in temperature. Fiber and wool toppers breathe better in humid climates, but they are bulkier and harder to dry out.",
+    "Then there is the odd sizing. Many vans need a custom cut or a trimmed standard size, and a few need a tri-fold design to fit a bench conversion. Check the weight, since you are hauling it. Look for a removable, washable cover and a non-slip base so it stays put on a platform. Ventilation underneath is the last thing to plan for, because a topper laid directly on a solid board can trap moisture and grow mildew."
    ],
    "picks": [
     {
-     "name": "Sample product 1",
-     "brand": "Example Co.",
-     "why": "Sample entry: a short note on why this item earns its space in a van.",
+     "name": "Lucid Memory Foam Mattress Topper",
+     "brand": "Lucid",
+     "why": "This is a well-rounded pick at $89.51 (13% off), with a 4.4 rating across 11,000 reviews. That track record suggests it suits many sleepers. A memory foam layer is a simple way to soften a firm or thin van mattress without a major build.",
      "best_for": "Best overall",
-     "price": "$199",
-     "merchant": "Example Store",
-     "url": "https://example.com",
-     "image": null
+     "price": "$89.51",
+     "merchant": "eBay - hyphaeon",
+     "url": "https://www.ebay.com/itm/960265428131?chn=ps&mkevt=1&mkcid=28&google_free_listing_action=view_item&srsltid=AY6E963iuEAbhrvpMWYlJed-Txnd5fVq1fuZ-6SNx2VIrpRW2Z6OJY1NMAg",
+     "image": "/img/products/best-mattress-topper-van-bed-1.jpg",
+     "rating": 4.4,
+     "reviews": 11000
     },
     {
-     "name": "Sample product 2",
-     "brand": "Example Co.",
-     "why": "Sample entry: a short note on why this item earns its space in a van.",
+     "name": "Slumber Solutions Highloft Supreme 2-Inch Memory Foam Topper",
+     "brand": "Slumber Solutions",
+     "why": "At $64.99 (52% off), it is the lowest-priced option here, and it still has a 4.5 rating from 17,000 reviews. The 2-inch thickness adds comfort while taking up little of the limited headroom above a van bed. It's a sensible choice if you want to spend less on bedding and more on the rest of the build.",
      "best_for": "Best budget",
-     "price": "$59",
-     "merchant": "Example Store",
-     "url": "https://example.com",
-     "image": null
-    }
-   ]
-  },
-  {
-   "slug": "sample-small-space-storage",
-   "title": "Storage that keeps a small van calm",
-   "dek": "Sample guide: bins, hooks and drawers that stay put.",
-   "category": "storage",
-   "date": "2026-12-10",
-   "image": "/img/storage.jpg",
-   "image_alt": "Organized drawers and hooks inside a van",
-   "intro": [
-    "Sample text for the preview."
-   ],
-   "picks": [
-    {
-     "name": "Sample product 1",
-     "brand": "Example Co.",
-     "why": "Sample entry: a short note on why this item earns its space in a van.",
-     "best_for": "Best overall",
-     "price": "$199",
-     "merchant": "Example Store",
-     "url": "https://example.com",
-     "image": null
+     "price": "$64.99",
+     "merchant": "Bed Bath & Beyond",
+     "url": "https://www.bedbathandbeyond.com/c/mattress-pads-toppers/mattress-toppers?t=38&featuredproduct=4756870&featuredoption=6511129&ci_sku=12661387-000-001&cnc=US&srsltid=AY6E963CGI00iMuQpOFsA6UZFZun_eF3s18S64i3mgPAHHxCgBbhr32Eblg",
+     "image": "/img/products/best-mattress-topper-van-bed-2.jpg",
+     "rating": 4.5,
+     "reviews": 17000
     },
     {
-     "name": "Sample product 2",
-     "brand": "Example Co.",
-     "why": "Sample entry: a short note on why this item earns its space in a van.",
-     "best_for": "Best budget",
-     "price": "$59",
-     "merchant": "Example Store",
-     "url": "https://example.com",
-     "image": null
+     "name": "Lucid Cooling Gel and Aloe Memory Foam Topper",
+     "brand": "Lucid",
+     "why": "The listing describes this as cooling gel and aloe infused, which is aimed at sleepers who run warm. That matters in a van, where small sleeping spaces can heat up on summer nights. It costs $98.00 and has a 4.4 rating from 10,000 reviews.",
+     "best_for": "Best for hot sleepers",
+     "price": "$98.00",
+     "merchant": "Walmart",
+     "url": "https://www.walmart.com/ip/Lucid-4-Cooling-Gel-with-Aloe-Plush-Memory-Foam-Mattress-Topper-Full/56208523?wmlspartner=wlpa&selectedSellerId=0&veh=seo_fpl&cn=google",
+     "image": "/img/products/best-mattress-topper-van-bed-3.jpg",
+     "rating": 4.4,
+     "reviews": 10000
+    },
+    {
+     "name": "The Company Store Wool Mattress Pad, Ivory",
+     "brand": "The Company Store",
+     "why": "Wool is a traditional choice for cold-weather bedding, and this pad has a 4.7 rating from 637 reviews. It's a premium buy at $344.00 (30% off), so it suits people who camp in the cold regularly. It adds a layer between you and a chilly van bed.",
+     "best_for": "Best for winter camping",
+     "price": "$344.00",
+     "merchant": "The Company Store",
+     "url": "https://www.thecompanystore.com/legends-hotel-australian-wool-mattress-pad/11027D-Q-NATURAL.html?srsltid=AY6E961koxfoaIrYfq5SnvYDMRwDtwaGYRgU3awuQgUma-3HhaqXbomM4RE",
+     "image": "/img/products/best-mattress-topper-van-bed-4.jpg",
+     "rating": 4.7,
+     "reviews": 637
+    },
+    {
+     "name": "Best Choice Products 4-Inch Tri-Fold Twin Topper",
+     "brand": "Best Choice Products",
+     "why": "The tri-fold, portable design suits convertible bench beds, since it can be folded away when the bench goes back to seating. It's a 4-inch twin-size topper at $109.99 (40% off), rated 4.2 from 556 reviews. Check the twin dimensions against your bench setup before ordering.",
+     "best_for": "Best for convertible bench beds",
+     "price": "$109.99",
+     "merchant": "Target",
+     "url": "https://www.target.com/p/best-choice-products-4in-thick-folding-portable-twin-mattress-topper-w-carry-case-washable-cover-gray/-/A-82323460?TCID=OGS&AFID=google&CPNG=Furniture+-+Target+Plus&adgroup=249-15&srsltid=AY6E962mieNFRElE1Ca-aQHfVwR1ooAzmKxfGzhmQe1znL7mB6EVjbAAWsQ",
+     "image": "/img/products/best-mattress-topper-van-bed-5.jpg",
+     "rating": 4.2,
+     "reviews": 556
+    },
+    {
+     "name": "Sleep On Latex Pure Green Natural Latex Topper",
+     "brand": "Sleep On Latex",
+     "why": "Natural latex is often chosen for damp conditions, which suits humid climates where bedding can feel clammy. It has the highest rating in this guide, 4.8 from 11,000 reviews. At $169.00 it costs more than the memory foam options.",
+     "best_for": "Best for humid climates",
+     "price": "$169.00",
+     "merchant": "SleepOnLatex",
+     "url": "https://sleeponlatex.com/products/natural-latex-mattress-topper?variant=41994980032596&srsltid=AY6E9634BUzBZUP0YewsZCFKEx3wsO5gvspzyfIfeVr2UNsCaAUvVu1w9FM",
+     "image": "/img/products/best-mattress-topper-van-bed-6.jpg",
+     "rating": 4.8,
+     "reviews": 11000
+    },
+    {
+     "name": "Zinus Green Tea Memory Foam Mattress Topper",
+     "brand": "Zinus",
+     "why": "Headroom is tight in a low-roof van, so a topper that adds comfort without much height is worth looking for. This one costs $89.95 and is rated 4.2 from 383 reviews. The listing doesn't state its thickness, so confirm that before buying. It is sold through the eBay seller bodegaloops.",
+     "best_for": "Best for low-roof vans",
+     "price": "$89.95",
+     "merchant": "eBay - bodegaloops",
+     "url": "https://www.ebay.com/itm/157780201812?chn=ps&mkevt=1&mkcid=28&google_free_listing_action=view_item&srsltid=AY6E961x9C03ptc4PVSYuwg2ZDYhRohFE_ee6qrS-S9vnk8C6oldAIJ8YXw",
+     "image": "/img/products/best-mattress-topper-van-bed-7.jpg",
+     "rating": 4.2,
+     "reviews": 383
+    },
+    {
+     "name": "Hypervent Aire Flow Moisture Barrier",
+     "brand": "Mattress Insider",
+     "why": "This is a moisture barrier rather than a comfort topper. Condensation can build up under a van mattress, so airflow and moisture control are worth planning for. It costs $151.25 (16% off) and is rated 4.2, but from only 35 reviews, so there is less feedback to go on than for the other picks.",
+     "best_for": "Best for moisture control",
+     "price": "$151.25",
+     "merchant": "Mattress Insider",
+     "url": "https://www.mattressinsider.com/mattress-condensation-prevention.html?attribute_pa_size=58x72&srsltid=AY6E960BL53Mim9npq9OhwNKfExG_dJfh-wmZChpcz94g8-xvH_YPjRrPGE",
+     "image": "/img/products/best-mattress-topper-van-bed-8.jpg",
+     "rating": 4.2,
+     "reviews": 35
     }
    ]
   }
