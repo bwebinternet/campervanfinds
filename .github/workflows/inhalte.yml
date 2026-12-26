@@ -18,6 +18,10 @@ on:
       guides:
         description: "Wie viele neue Guides schreiben"
         default: "1"
+      auffrischen:
+        description: "Bestehende Guides: Produkte ohne Amazon-Link durch Amazon-Produkte ersetzen"
+        type: boolean
+        default: false
   schedule:
     - cron: "13 7 * * 1,3,5"
 
@@ -51,7 +55,7 @@ jobs:
 
       - name: Guides schreiben
         working-directory: pipeline
-        run: python3 build_guide.py --count "${{ inputs.guides || '1' }}"
+        run: python3 build_guide.py --count "${{ inputs.guides || '1' }}" ${{ inputs.auffrischen && '--refresh' || '' }}
 
       - name: Titelfotos erzeugen
         working-directory: pipeline

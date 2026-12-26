@@ -1,8 +1,8 @@
 """Writes the next guide from topics.json into data/site.json.
 
 1. Claude plans the guide: title, intro and 6–8 product slots ("best overall", "best budget", ...) with a shopping query each.
-2. SerpAPI Google Shopping (US) finds real products for every slot; a second call gets the real retailer link.
-   Amazon links get the Associates tag.
+2. SerpAPI finds real products for every slot: Amazon.com first (Associates tag), otherwise trusted US retailers
+   via Google Shopping. eBay, TikTok Shop and similar marketplaces are never used.
 3. Claude writes a short note per pick – only from the product data it was given, no invented specs or tests.
 4. Product photos are downloaded to public/img/products/, the cover photo is queued for make_images.py (Higgsfield).
 
@@ -60,36 +60,79 @@ def with_tag(url):
     return urlunparse(u._replace(query=urlencode(q)))
 
 
-def find_product(query, used):
-    data = serp({"engine": "google_shopping", "q": query, "gl": "us", "hl": "en", "location": "United States"})
-    results = data.get("shopping_results") or []
-    def score(r):
-        return (r.get("rating") or 0) * min((r.get("reviews") or 0), 5000) ** 0.3
-    good = [r for r in results if r.get("price") and (r.get("rating") or 0) >= 4.2 and (r.get("reviews") or 0) >= 40]
-    for r in sorted(good or results[:5], key=score, reverse=True):
+# Marketplaces and shops we never link to (unreliable sellers, no affiliate program for us)
+BLOCK = ("ebay", "tiktok", "temu", "aliexpress", "wish", "facebook", "alibaba", "dhgate", "shein", "mercari", "poshmark", "etsy")
+# Well-known US retailers used when Amazon has no good match (CJ/Impact programs can be added later)
+TRUSTED = ("walmart", "target", "best buy", "rei", "home depot", "lowe's", "lowes", "camping world", "backcountry",
+           "dick's", "cabela", "bass pro", "costco", "b&h", "jackery", "bluetti", "ecoflow", "anker", "goal zero",
+           "dometic", "bougerv", "renogy", "maxxair", "yeti", "coleman", "camp chef", "jetboil", "snow peak", "helinox")
+
+
+def ok(r, min_rating=4.2, min_reviews=40):
+    return (r.get("rating") or 0) >= min_rating and (r.get("reviews") or 0) >= min_reviews
+
+
+def score(r):
+    return (r.get("rating") or 0) * min((r.get("reviews") or 0), 20000) ** 0.3
+
+
+def from_amazon(query, used):
+    """First choice: Amazon.com, so every pick earns through the Associates tag."""
+    data = serp({"engine": "amazon", "k": query, "amazon_domain": "amazon.com"})
+    results = [r for r in data.get("organic_results") or [] if r.get("asin") and not r.get("sponsored")]
+    for r in sorted([r for r in results if ok(r)], key=score, reverse=True):
         key = slugify(r.get("title", ""))[:40]
         if key in used:
             continue
-        link, store, price = None, r.get("source"), r.get("price")
+        used.add(key)
+        price = r.get("price")
+        if isinstance(price, dict):
+            price = price.get("raw") or price.get("value")
+        return {"title": r.get("title"), "price": price or r.get("extracted_price") and f"${r['extracted_price']}",
+                "merchant": "Amazon", "url": with_tag(f"https://www.amazon.com/dp/{r['asin']}"),
+                "rating": r.get("rating"), "reviews": r.get("reviews"), "thumbnail": r.get("thumbnail"),
+                "details": ", ".join(str(x) for x in (r.get("extensions") or [])[:6])}
+    return None
+
+
+def from_shopping(query, used):
+    """Fallback: Google Shopping, trusted retailers only, real store link via the immersive product call."""
+    data = serp({"engine": "google_shopping", "q": query, "gl": "us", "hl": "en", "location": "United States"})
+    results = [r for r in data.get("shopping_results") or [] if r.get("price")
+               and not any(b in (r.get("source") or "").lower() for b in BLOCK)]
+    for r in sorted([r for r in results if ok(r)], key=score, reverse=True):
+        key = slugify(r.get("title", ""))[:40]
+        if key in used:
+            continue
         api = r.get("serpapi_immersive_product_api")
-        if api:  # real retailer link instead of Google's comparison page
-            try:
-                d = requests.get(api, params={"api_key": os.environ["SERPAPI_KEY"]}, timeout=40).json()
-                stores = (d.get("product_results") or {}).get("stores") or []
-                stores = [s for s in stores if s.get("link")]
-                pick = next((s for s in stores if "amazon" in (s.get("name") or "").lower()), stores[0] if stores else None)
-                if pick:
-                    link, store, price = pick["link"], pick.get("name") or store, pick.get("price") or price
-            except Exception as e:  # noqa: BLE001
-                print("  immersive failed:", e)
-        link = link or r.get("product_link")
-        if not link:
+        if not api:
+            continue
+        try:
+            d = requests.get(api, params={"api_key": os.environ["SERPAPI_KEY"]}, timeout=40).json()
+        except Exception as e:  # noqa: BLE001
+            print("  immersive failed:", e)
+            continue
+        stores = [x for x in (d.get("product_results") or {}).get("stores") or [] if x.get("link")]
+        stores = [x for x in stores if not any(b in (x.get("name") or "").lower() for b in BLOCK)]
+        pick = next((x for x in stores if "amazon" in (x.get("name") or "").lower()), None) or \
+            next((x for x in stores if any(t in (x.get("name") or "").lower() for t in TRUSTED)), None)
+        if not pick:
             continue
         used.add(key)
-        return {"title": r.get("title"), "price": price, "merchant": store, "url": with_tag(link),
-                "rating": r.get("rating"), "reviews": r.get("reviews"), "thumbnail": r.get("thumbnail"),
-                "details": ", ".join(r.get("extensions") or [])[:300]}
+        return {"title": r.get("title"), "price": pick.get("price") or r.get("price"), "merchant": pick.get("name"),
+                "url": with_tag(pick["link"]), "rating": r.get("rating"), "reviews": r.get("reviews"),
+                "thumbnail": r.get("thumbnail"), "details": ", ".join(r.get("extensions") or [])[:300]}
     return None
+
+
+def find_product(query, used):
+    try:
+        p = from_amazon(query, used)
+        if p:
+            return p
+    except Exception as e:  # noqa: BLE001
+        print("  amazon search failed:", e)
+    return from_shopping(query, used)
 
 
 def save_photo(url, path):
@@ -130,7 +173,7 @@ def build_one(site, topic):
         if p.get("thumbnail") and save_photo(p["thumbnail"], PRODUCT_DIR / f"{slug}-{i + 1}.jpg"):
             img = f"/img/products/{slug}-{i + 1}.jpg"
         picks.append({"name": n.get("name") or p["title"][:70], "brand": n.get("brand"), "why": n.get("why") or "",
-                      "best_for": s["best_for"], "price": p["price"], "merchant": p["merchant"], "url": p["url"],
+                      "best_for": s["best_for"], "query": s["query"], "price": p["price"], "merchant": p["merchant"], "url": p["url"],
                       "image": img, "rating": p.get("rating"), "reviews": p.get("reviews")})
     cover = f"/img/guides/{slug}.jpg"
     queue = load(PROMPTS, [])
@@ -142,9 +185,52 @@ def build_one(site, topic):
     return slug
 
 
+def refresh(site):
+    """Re-find products for picks that do not link to Amazon (same product by name first), then rewrite their notes."""
+    used = {slugify(p["name"])[:40] for g in site["guides"] for p in g["picks"] if p.get("merchant") == "Amazon"}
+    for g in site["guides"]:
+        todo = [i for i, p in enumerate(g["picks"]) if p.get("merchant") != "Amazon"]
+        if not todo:
+            continue
+        print("Refresh:", g["slug"], f"({len(todo)} picks)")
+        changed = []
+        for i in todo:
+            old = g["picks"][i]
+            new = None
+            for q in (old["name"], old.get("query")):
+                if q:
+                    try:
+                        new = from_amazon(q, used)
+                    except Exception as e:  # noqa: BLE001
+                        print("  amazon search failed:", e)
+                    if new:
+                        break
+            if not new and old.get("query"):
+                new = from_shopping(old["query"], used)
+            if not new:
+                print("  kept:", old["name"])
+                continue
+            print(f"  {old['best_for']}: {new['title'][:60]} – {new['price']} @ {new['merchant']}")
+            changed.append((i, new))
+        if not changed:
+            continue
+        listing = "\n".join(f"{n + 1}. slot: {g['picks'][i]['best_for']} | title: {p['title']} | price: {p['price']} | rating: {p['rating']} "
+                            f"({p['reviews']} reviews) | store: {p['merchant']} | details: {p['details']}" for n, (i, p) in enumerate(changed))
+        notes = parse_json(claude(WRITE.format(title=g["title"], products=listing), MODEL_WRITE, 2500)) or []
+        for n, (i, p) in enumerate(changed):
+            note = notes[n] if n < len(notes) else {}
+            img = g["picks"][i].get("image")
+            if p.get("thumbnail") and save_photo(p["thumbnail"], PRODUCT_DIR / f"{g['slug']}-{i + 1}.jpg"):
+                img = f"/img/products/{g['slug']}-{i + 1}.jpg"
+            g["picks"][i].update({"name": note.get("name") or p["title"][:70], "brand": note.get("brand"),
+                                  "why": note.get("why") or g["picks"][i]["why"], "price": p["price"], "merchant": p["merchant"],
+                                  "url": p["url"], "image": img, "rating": p.get("rating"), "reviews": p.get("reviews")})
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--count", type=int, default=1, help="how many new guides to write")
+    ap.add_argument("--refresh", action="store_true", help="swap non-Amazon picks in existing guides for Amazon products")
     a = ap.parse_args()
     if not os.environ.get("SERPAPI_KEY"):
         sys.exit("SERPAPI_KEY missing")
@@ -152,6 +238,8 @@ def main():
     if site["site"].get("sample"):  # first real run: drop the placeholder guides
         site["guides"] = []
         site["site"]["sample"] = False
+    if a.refresh:
+        refresh(site)
     topics = load(TOPICS, {})["topics"]
     done = set(site["site"].get("topics_done", []))
     todo = [t for t in topics if t["topic"] not in done]
