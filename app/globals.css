@@ -154,3 +154,7 @@ h1,h2,h3{font-family:var(--head);font-weight:800;font-stretch:78%;letter-spacing
 }
 .mnav{display:none}
 @media(max-width:700px){.mnav{display:flex;gap:18px;overflow-x:auto;padding:10px 20px;border-bottom:1px solid var(--hair);font:600 13.5px var(--head);background:#fff}.mnav a{white-space:nowrap;flex:none;text-decoration:none;color:var(--soft)}}
+
+/* Long headlines get a smaller size so they stay at 3-4 lines */
+.hero h1.long,.ghero h1.long{font-size:clamp(38px,5vw,78px);max-width:17ch}
+.hero .w,.ghero .w{padding-top:40px}

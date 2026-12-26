@@ -35,10 +35,18 @@ Reply with JSON only:
 }}
 Use 6 to 8 slots, each a clearly different use case. Keep queries generic (no brand names) unless the category is defined by one."""
 
-WRITE = """You write short product notes for a camper van gear guide titled "{title}".
-For each product below, write JSON only, a list in the same order:
-[{{"name": "clean product name, max 8 words, brand first if known", "brand": "brand or null",
-   "why": "2-3 sentences on why it fits this slot for life in a van. Use ONLY the facts given (title, price, rating, reviews, store, details). You may explain general reasons (e.g. why a lighter unit matters in a van). Never invent specs, measurements, test results or personal experience."}}]
+WRITE = """You are the editor of Campervan Finds, a modern outdoor magazine. Write the product notes for the guide "{title}".
+For each product below, return JSON only, a list in the same order:
+[{{"fits": true or false – false if the product is not really the kind of product this guide is about (e.g. a jump starter in a power station guide) or does not suit the slot,
+   "name": "clean product name, max 8 words, brand first if known",
+   "brand": "brand or null",
+   "why": "2-3 sentences in a confident magazine voice: who this pick is for and why it earns its space in a van."}}]
+
+Rules for "why":
+- Use ONLY facts from the data given (title, price, rating, number of reviews, details). You may add general reasoning about van life (space, weight, power draw, noise, cold, damp).
+- Never invent specs, measurements, test results or personal experience.
+- Never talk about "the listing", "the seller", the store, data sources, missing information, or tell the reader to check or confirm anything.
+- Mention the rating at most once, naturally (e.g. "owners rate it 4.7 out of 5").
 
 Products:
 {products}"""
@@ -166,9 +174,15 @@ def build_one(site, topic):
     listing = "\n".join(f"{i + 1}. slot: {s['best_for']} | title: {p['title']} | price: {p['price']} | rating: {p['rating']} "
                         f"({p['reviews']} reviews) | store: {p['merchant']} | details: {p['details']}" for i, (s, p) in enumerate(found))
     notes = parse_json(claude(WRITE.format(title=plan["title"], products=listing), MODEL_WRITE, 2500)) or []
+    keep = [(s, p, notes[i] if i < len(notes) else {}) for i, (s, p) in enumerate(found)]
+    fitting = [k for k in keep if k[2].get("fits", True)]
+    if len(fitting) >= 4:
+        for s, p, n in keep:
+            if not n.get("fits", True):
+                print("  dropped (does not fit):", p["title"][:60])
+        keep = fitting
     picks = []
-    for i, (s, p) in enumerate(found):
-        n = notes[i] if i < len(notes) else {}
+    for i, (s, p, n) in enumerate(keep):
         img = None
         if p.get("thumbnail") and save_photo(p["thumbnail"], PRODUCT_DIR / f"{slug}-{i + 1}.jpg"):
             img = f"/img/products/{slug}-{i + 1}.jpg"
@@ -217,14 +231,22 @@ def refresh(site):
         listing = "\n".join(f"{n + 1}. slot: {g['picks'][i]['best_for']} | title: {p['title']} | price: {p['price']} | rating: {p['rating']} "
                             f"({p['reviews']} reviews) | store: {p['merchant']} | details: {p['details']}" for n, (i, p) in enumerate(changed))
         notes = parse_json(claude(WRITE.format(title=g["title"], products=listing), MODEL_WRITE, 2500)) or []
+        drop = []
         for n, (i, p) in enumerate(changed):
             note = notes[n] if n < len(notes) else {}
+            if note.get("fits") is False:
+                drop.append(i)
+                continue
             img = g["picks"][i].get("image")
             if p.get("thumbnail") and save_photo(p["thumbnail"], PRODUCT_DIR / f"{g['slug']}-{i + 1}.jpg"):
                 img = f"/img/products/{g['slug']}-{i + 1}.jpg"
             g["picks"][i].update({"name": note.get("name") or p["title"][:70], "brand": note.get("brand"),
                                   "why": note.get("why") or g["picks"][i]["why"], "price": p["price"], "merchant": p["merchant"],
                                   "url": p["url"], "image": img, "rating": p.get("rating"), "reviews": p.get("reviews")})
+        if drop and len(g["picks"]) - len(drop) >= 4:
+            for i in sorted(drop, reverse=True):
+                print("  dropped (does not fit):", g["picks"][i]["name"])
+                del g["picks"][i]
 
 
 def main():

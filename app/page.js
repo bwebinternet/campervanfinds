@@ -11,7 +11,7 @@ export default function Home() {
         <img src="/img/hero-desert.jpg" alt="Camper van parked above a red rock canyon at golden hour" fetchPriority="high" />
         <div className="w">
           <div className="k">Latest guide · {lead.cat?.name}</div>
-          <h1><a href={`/guides/${lead.slug}/`}>{lead.title}</a></h1>
+          <h1 className={lead.title.length > 42 ? "long" : ""}><a href={`/guides/${lead.slug}/`}>{lead.title}</a></h1>
           <p>{lead.dek}</p>
           <div><a className="btn light" href={`/guides/${lead.slug}/`}>Read the guide →</a></div>
         </div>

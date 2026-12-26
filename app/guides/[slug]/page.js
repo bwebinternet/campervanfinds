@@ -25,7 +25,7 @@ export default async function Guide({ params }) {
         <img src={g.image} alt={g.image_alt || ''} fetchPriority="high" />
         <div className="w">
           <div className="k"><a href={`/category/${g.category}/`} style={{ textDecoration: 'none' }}>{g.cat?.name}</a> · {g.picks.length} picks</div>
-          <h1>{g.title}</h1>
+          <h1 className={g.title.length > 42 ? "long" : ""}>{g.title}</h1>
           <p>{g.dek}</p>
         </div>
       </section>
