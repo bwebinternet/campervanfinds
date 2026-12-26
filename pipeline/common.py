@@ -9,7 +9,7 @@ DATA.mkdir(exist_ok=True)
 MODEL_EXTRACT = os.environ.get("MODEL_EXTRACT", "claude-haiku-5-5")
 MODEL_WRITE = os.environ.get("MODEL_WRITE", "claude-sonnet-5-5")
 
-AMAZON_TAG = os.environ.get("AMAZON_TAG", "pinterestpersonal04-20")
+AMAZON_TAG = os.environ.get("AMAZON_TAG", "campervanfinds-20")
 
 
 def load(path, default):
