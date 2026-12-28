@@ -3,9 +3,10 @@
   "name": "Campervan Finds",
   "url": "https://campervanfinds.com",
   "sample": false,
-  "updated": "2026-12-26",
+  "updated": "2026-12-28",
   "topics_done": [
    "best 12V fridge for a camper van",
+   "best camp chairs for van life",
    "best mattress topper for a van bed",
    "best portable power station for van life"
   ]
@@ -268,6 +269,126 @@
      "image": "/img/products/best-mattress-topper-van-bed-7.jpg",
      "rating": 4.4,
      "reviews": 27800
+    }
+   ]
+  },
+  {
+   "slug": "best-camp-chairs-for-van-life",
+   "title": "Best Camp Chairs for Van Life: Comfort That Packs Small",
+   "dek": "Seating that survives daily use, fits a cramped garage, and still feels good after hours at camp.",
+   "category": "outdoor-living",
+   "date": "2026-12-28",
+   "image": "/img/guides/best-camp-chairs-for-van-life.jpg",
+   "image_alt": "Two camp chairs beside a camper van at sunset in the red rock desert near Moab, Utah",
+   "intro": [
+    "In a camper van, every chair competes with bikes, bins, water jugs and boots for the same few cubic feet. A chair that feels great at a campground but eats a third of your storage will end up left at home, or worse, stay in the van and never get used. The real challenge is finding seating that is comfortable enough for a long evening and compact enough to disappear when you drive.",
+    "Start with packed size and weight, since you will be hauling it out of a side door or rear garage again and again. Then look at how it sits: seat height, back support, and whether you can get out of it easily after a day of hiking. Frame materials matter too. Aluminum resists rust after wet mornings, while steel is often sturdier but heavier. Check the feet as well, because narrow legs sink into sand and soft dirt.",
+    "Finally, think about how you actually live. Solo travelers may want one great chair, couples need a pair that stack or nest, and anyone who works remotely may care more about a supportive seat than a featherweight one. Features like cup holders, side tables, shade and warmth are nice, but only if they do not add bulk. The picks below cover different van sizes, budgets and habits."
+   ],
+   "picks": [
+    {
+     "name": "GCI Outdoor Freestyle Rocker Camping Chair",
+     "brand": "GCI Outdoor",
+     "why": "This is the chair for anyone who wants to properly unwind after a day of driving, thanks to its rocking motion, which is rare among camp chairs. More than 46,000 reviewers have helped it earn a 4.8 out of 5, which is hard to ignore at $80. It's a comfort-first pick, best for vanners who have a spot in the garage or under the bed to store it.",
+     "best_for": "Best overall",
+     "query": "folding camp chair with armrests and cup holder",
+     "price": "$80.00",
+     "merchant": "Amazon",
+     "url": "https://www.amazon.com/dp/B09TDGG6KH?tag=campervanfinds-20",
+     "image": "/img/products/best-camp-chairs-for-van-life-1.jpg",
+     "rating": 4.8,
+     "reviews": 46200
+    },
+    {
+     "name": "Cascade Mountain Tech Folding Camp Chair with Carry Bag",
+     "brand": "Cascade Mountain Tech",
+     "why": "A folding chair that comes with its own carry bag is just what a small van needs, because it can be slotted into a gap by a door or under a bench. At $39.99 it's an easy way to add a seat without giving up floor space. Owners rate it 4.5 out of 5 across nearly 8,000 reviews, so it's a safe pick for solo travelers or couples who don't want to compromise on space.",
+     "best_for": "Best for small vans",
+     "query": "compact packable camping chair small packed size",
+     "price": "$39.99",
+     "merchant": "Amazon",
+     "url": "https://www.amazon.com/dp/B01EVQ1Y6W?tag=campervanfinds-20",
+     "image": "/img/products/best-camp-chairs-for-van-life-2.jpg",
+     "rating": 4.5,
+     "reviews": 7800
+    },
+    {
+     "name": "Helinox Chair Zero Ultralight Camping Chair",
+     "brand": "Helinox",
+     "why": "The Chair Zero is for people who count every gram and every inch of storage, and its ultralight, compact design is the whole point. It's the chair to bring on a trailhead stop or a beach day when you don't want a heavy seat to carry. At $92.37 it costs more than basic chairs, but vanlifers who value space over padding will find it worth it.",
+     "best_for": "Best ultralight",
+     "query": "ultralight backpacking camp chair under 2 lbs",
+     "price": "$92.37",
+     "merchant": "Amazon",
+     "url": "https://www.amazon.com/dp/B01M07GTOE?tag=campervanfinds-20",
+     "image": "/img/products/best-camp-chairs-for-van-life-3.jpg",
+     "rating": 4.6,
+     "reviews": 2300
+    },
+    {
+     "name": "Best Choice Products Zero Gravity Chairs, Set of 2",
+     "brand": "Best Choice Products",
+     "why": "If your idea of camp life is lying back with a book, this pair of zero gravity recliners is the one. A set of two for $99.99 makes it a good deal for couples, and more than 66,000 reviews with a 4.5 out of 5 rating show how popular they are. Recliners take up more storage room than a basic folding chair, so they suit larger vans or travelers who mostly camp in one place for a few days.",
+     "best_for": "Best for lounging",
+     "query": "low profile camping lounge chair reclining",
+     "price": "$99.99",
+     "merchant": "Amazon",
+     "url": "https://www.amazon.com/dp/B003KK3C52?tag=campervanfinds-20",
+     "image": "/img/products/best-camp-chairs-for-van-life-4.jpg",
+     "rating": 4.5,
+     "reviews": 66500
+    },
+    {
+     "name": "Coleman Big-N-Tall Camping Chair with Cup Holder",
+     "brand": "Coleman",
+     "why": "This Coleman is made for bigger frames, with a roomier cut that gives taller and broader campers a seat that fits. A cup holder and a side pocket keep a drink and your phone within reach. At $65.99 and rated 4.7 out of 5 by more than 7,000 owners, it's a good choice for beach stops and other outdoor spots where you want a seat that feels solid.",
+     "best_for": "Best for sand and soft ground",
+     "query": "camp chair wide feet for sand beach camping",
+     "price": "$65.99",
+     "merchant": "Amazon",
+     "url": "https://www.amazon.com/dp/B0CVSBTXZ4?tag=campervanfinds-20",
+     "image": "/img/products/best-camp-chairs-for-van-life-5.jpg",
+     "rating": 4.7,
+     "reviews": 7200
+    },
+    {
+     "name": "Timber Ridge Heavy Duty High Back Camping Chair",
+     "brand": "Timber Ridge",
+     "why": "For laptop sessions outside the van, a high back and a heavy-duty 500 lb rating mean you get proper support when you need to sit for hours. That makes it a solid pick for remote workers who want a real seat rather than a perch. It costs $89.99 and 2,400 owners rate it 4.7 out of 5.",
+     "best_for": "Best for remote work",
+     "query": "camping chair with high back and lumbar support",
+     "price": "$89.99",
+     "merchant": "Amazon",
+     "url": "https://www.amazon.com/dp/B0GYYRM1DZ?tag=campervanfinds-20",
+     "image": "/img/products/best-camp-chairs-for-van-life-6.jpg",
+     "rating": 4.7,
+     "reviews": 2400
+    },
+    {
+     "name": "Coleman Portable Camping Chair with 4-Can Cooler",
+     "brand": "Coleman",
+     "why": "A cushioned seat and back are more comfortable than bare fabric on a cold evening. The built-in four-can cooler means you can keep a few drinks close without walking back to the fridge. It's $49.99 and has more than 61,000 reviews, making it a well-proven everyday chair for colder-weather camping.",
+     "best_for": "Best for winter",
+     "query": "insulated camp chair for cold weather",
+     "price": "$49.99",
+     "merchant": "Amazon",
+     "url": "https://www.amazon.com/dp/B00339910A?tag=campervanfinds-20",
+     "image": "/img/products/best-camp-chairs-for-van-life-7.jpg",
+     "rating": 4.7,
+     "reviews": 61300
+    },
+    {
+     "name": "Kijaro Dual Lock Folding Camping Chair",
+     "brand": "Kijaro",
+     "why": "At $34.98 this is the budget pick for anyone who wants a decent seat without spending much. The dual lock design and the Hanami Pink colorway give it some personality. It has more than 19,000 reviews and owners rate it 4.7 out of 5, which is impressive at this price. It's a smart first chair for new vanlifers or a spare for guests.",
+     "best_for": "Best budget",
+     "query": "cheap folding camp chair with carry bag",
+     "price": "$34.98",
+     "merchant": "Amazon",
+     "url": "https://www.amazon.com/dp/B004C0OGDG?tag=campervanfinds-20",
+     "image": "/img/products/best-camp-chairs-for-van-life-8.jpg",
+     "rating": 4.7,
+     "reviews": 19300
     }
    ]
   }
