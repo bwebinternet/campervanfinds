@@ -3,12 +3,13 @@
   "name": "Campervan Finds",
   "url": "https://campervanfinds.com",
   "sample": false,
-  "updated": "2026-12-28",
+  "updated": "2026-12-30",
   "topics_done": [
    "best 12V fridge for a camper van",
    "best camp chairs for van life",
    "best mattress topper for a van bed",
-   "best portable power station for van life"
+   "best portable power station for van life",
+   "best storage bins for a camper van"
   ]
  },
  "categories": [
@@ -389,6 +390,100 @@
      "image": "/img/products/best-camp-chairs-for-van-life-8.jpg",
      "rating": 4.7,
      "reviews": 19300
+    }
+   ]
+  },
+  {
+   "slug": "best-storage-bins-camper-van",
+   "title": "Best Storage Bins for a Camper Van, Sorted by Use",
+   "dek": "From garage shelves to under-bed gaps, these bin types keep gear secure, accessible, and quiet on rough roads.",
+   "category": "storage",
+   "date": "2026-12-30",
+   "image": "/img/guides/best-storage-bins-camper-van.jpg",
+   "image_alt": "Camper van with open rear doors and stacked storage bins at a red rock overlook in Utah",
+   "intro": [
+    "Van storage fails in predictable ways. A bin that looked fine in the garage slides across the floor on the first washboard road, rattles through every mile, or turns out to be two inches too tall for the cabinet you bought it for. Loose gear also ends up in the wrong place: the cooking kit is buried under the recovery boards, and the rain jacket is at the bottom of the pile when the weather turns.",
+    "Start with measurements, not with the bin. Check the interior depth, width, and height of the spot you want to fill, then allow for lids that open, handles that fit, and the curve of a wall. Weight matters too. Thick hard-sided totes are tough but heavy, while soft or collapsible bins save payload and squeeze into odd gaps. Think about how you will reach the contents: top-loading bins suit under-bed areas poorly, and drawers or front-opening bins suit cabinets better.",
+    "Then think about how the bin stays put and how it behaves in daily use. Lids should latch, since a bin that pops open while braking is a hazard. Stackable shapes make the best use of tall cargo areas, and tie-down points or straps keep things from shifting. Check how well each type handles moisture, dust, and temperature swings, and whether it keeps food smells in. Clear or labeled bins save you from opening every one to find a headlamp."
+   ],
+   "picks": [
+    {
+     "name": "IRIS USA 6-Pack 32.5 Quart Clip Box",
+     "brand": "IRIS USA",
+     "why": "A set of six latching 32.5-quart bins gives you a uniform, stackable system for the whole van: kitchen kit, tools, spares, clothes. Matching boxes stack cleanly, and the latching lids keep contents put when the road gets rough. At $45.99 for six and a 4.4 out of 5 rating across more than 27,000 reviews, it's the easy default.",
+     "best_for": "Best overall",
+     "query": "latching stackable storage bin with lid 27 quart",
+     "price": "$45.99",
+     "merchant": "Amazon",
+     "url": "https://www.amazon.com/dp/B0GPS742LV?tag=campervanfinds-20",
+     "image": "/img/products/best-storage-bins-camper-van-1.jpg",
+     "rating": 4.4,
+     "reviews": 27100
+    },
+    {
+     "name": "Sterilite Large Clip Box with Latching Lid",
+     "brand": "Sterilite",
+     "why": "If you just need one or two latching bins to tame a messy locker, this is the cheapest way to start. At $13.99 it's an easy way to try a layout before committing to a full set. The clear base and lid let you see what's inside without unstacking, and owners rate it 4.7 out of 5 across more than 9,000 reviews.",
+     "best_for": "Best budget",
+     "query": "cheap plastic storage tote with lid 16 quart",
+     "price": "$13.99",
+     "merchant": "Amazon",
+     "url": "https://www.amazon.com/dp/B01JREMQXS?tag=campervanfinds-20",
+     "image": "/img/products/best-storage-bins-camper-van-2.jpg",
+     "rating": 4.7,
+     "reviews": 9200
+    },
+    {
+     "name": "Budding Joy 95L Under Bed Storage Containers, 4-Pack",
+     "brand": "Budding Joy",
+     "why": "The space beneath a van bed is the most valuable storage you have, and this four-pack of 95L containers is built to fill it. It suits off-season clothes, bedding and spare gear you don't need daily. At $21.99 for four, it's an inexpensive way to turn dead space into organised storage.",
+     "best_for": "Best for under the bed",
+     "query": "low profile under bed storage bin with wheels",
+     "price": "$21.99",
+     "merchant": "Amazon",
+     "url": "https://www.amazon.com/dp/B09Q38H2J4?tag=campervanfinds-20",
+     "image": "/img/products/best-storage-bins-camper-van-3.jpg",
+     "rating": 4.3,
+     "reviews": 17600
+    },
+    {
+     "name": "Amazon Basics Collapsible Cube Storage Bins",
+     "brand": "Amazon Basics",
+     "why": "In a small van, every bin that folds flat when empty gives you space back. These collapsible cubes suit clothes, towels and soft goods, and they stow easily when you don't need them. At $18.98 with a 4.8 out of 5 rating across more than 22,000 reviews, they're a well-proven choice for tight layouts.",
+     "best_for": "Best for small vans",
+     "query": "collapsible fabric storage cube with handles",
+     "price": "$18.98",
+     "merchant": "Amazon",
+     "url": "https://www.amazon.com/dp/B07TXL6VXK?tag=campervanfinds-20",
+     "image": "/img/products/best-storage-bins-camper-van-4.jpg",
+     "rating": 4.8,
+     "reviews": 22300
+    },
+    {
+     "name": "Vtopmart 24-Piece Airtight Food Storage Containers",
+     "brand": "Vtopmart",
+     "why": "Pasta, rice, cereal and snacks stay organised in uniform airtight containers that stack tidily in a small cupboard. That helps keep dry goods protected from the damp and tempting to pests in a van. With 24 pieces for $31.99 and a 4.7 out of 5 rating from over 29,000 reviews, it's a strong pantry foundation.",
+     "best_for": "Best for the pantry",
+     "query": "clear airtight food storage bins pantry organizer",
+     "price": "$31.99",
+     "merchant": "Amazon",
+     "url": "https://www.amazon.com/dp/B08ZK5WDWN?tag=campervanfinds-20",
+     "image": "/img/products/best-storage-bins-camper-van-5.jpg",
+     "rating": 4.7,
+     "reviews": 29200
+    },
+    {
+     "name": "Plano Storage Trunks",
+     "brand": "Plano",
+     "why": "For recovery gear, tools, camp kit and anything else that takes a beating, a trunk-style bin is the sturdier choice over a standard tote. It's the one to put in a garage space or rear locker, where heavy items get thrown around. At $63.30 it costs more than the basic bins here, but owners rate it 4.6 out of 5 across more than 7,000 reviews.",
+     "best_for": "Best for rugged gear",
+     "query": "heavy duty storage box with locking lid for truck bed",
+     "price": "$63.30",
+     "merchant": "Amazon",
+     "url": "https://www.amazon.com/dp/B00HVCPT4W?tag=campervanfinds-20",
+     "image": "/img/products/best-storage-bins-camper-van-6.jpg",
+     "rating": 4.6,
+     "reviews": 7300
     }
    ]
   }
