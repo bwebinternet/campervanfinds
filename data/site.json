@@ -3,10 +3,11 @@
   "name": "Campervan Finds",
   "url": "https://campervanfinds.com",
   "sample": false,
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "topics_done": [
    "best 12V fridge for a camper van",
    "best camp chairs for van life",
+   "best flexible solar panels for a camper van roof",
    "best mattress topper for a van bed",
    "best portable power station for van life",
    "best storage bins for a camper van"
@@ -484,6 +485,126 @@
      "image": "/img/products/best-storage-bins-camper-van-6.jpg",
      "rating": 4.6,
      "reviews": 7300
+    }
+   ]
+  },
+  {
+   "slug": "best-flexible-solar-panels-camper-van-roof",
+   "title": "Best Flexible Solar Panels for a Camper Van Roof",
+   "dek": "Flexible panels save weight and fit curved roofs, but they run hotter and mount differently. Here is how to pick the right ones.",
+   "category": "power-solar",
+   "date": "2027-01-01",
+   "image": "/img/guides/best-flexible-solar-panels-camper-van-roof.jpg",
+   "image_alt": "Camper van with flexible solar panels on its roof parked below red rock cliffs in Utah",
+   "intro": [
+    "Most van builds hit the same wall: a fridge, a fan, a laptop and a phone or two quietly drain the battery, and the roof is the only place to make that power back. Roof space is limited by vents, racks and the curve of the body. Weight matters too, because every pound you add up high affects handling and fuel economy.",
+    "Flexible panels are popular because they are light, thin and can follow a gentle curve, and they can sit where a rigid frame will not. The tradeoff is heat. With no air gap under them, they run warmer and may lose output in summer sun, and some cheaper models wear out sooner than glass-framed ones. Mounting is the other big decision: strong adhesive gives a clean low-profile look but is hard to undo, while other mounting systems leave room for airflow and make future repairs easier.",
+    "Before you buy, work out your daily power use in amp-hours, then match wattage to the free roof space you actually have. Check cell layout and bypass diodes for shade tolerance, the panel's voltage against your charge controller, cable length and connector type, and how you will route wires through the roof. Bend limits, warranty terms and how well the panel handles a car wash or low branches are worth a look too. The picks below cover different vans, budgets and travel styles."
+   ],
+   "picks": [
+    {
+     "name": "Renogy 100W 240° Ultra Flex Solar Panel",
+     "brand": "Renogy",
+     "why": "A 100-watt flexible panel that bends up to 240°, so it suits vanners who want a low-profile array without drilling through a rigid frame. At $148.99 it sits in the middle of the range, and owners rate it 4.4 out of 5 across 980 reviews. That makes it an easy all-rounder for a first roof install.",
+     "best_for": "Best overall",
+     "query": "100W flexible solar panel 12V monocrystalline for RV",
+     "price": "$148.99",
+     "merchant": "Amazon",
+     "url": "https://www.amazon.com/dp/B07BMNGVV3?tag=campervanfinds-20",
+     "image": "/img/products/best-flexible-solar-panels-camper-van-roof-1.jpg",
+     "rating": 4.4,
+     "reviews": 980
+    },
+    {
+     "name": "Renogy 100W ShadowFlux Flexible Solar Panel",
+     "brand": "Renogy",
+     "why": "This N-type 100-watt flexible panel is a capable, efficient choice for a van roof. At $170.83 it costs more than the standard Renogy 100W flexible panel, so it doesn't earn a budget slot. It makes more sense as a step-up pick for buyers who want the higher-efficiency cell tech.",
+     "best_for": "Best budget",
+     "query": "cheap 100 watt flexible solar panel for camper van",
+     "price": "$170.83",
+     "merchant": "Amazon",
+     "url": "https://www.amazon.com/dp/B0HJR1VRF7?tag=campervanfinds-20",
+     "image": "/img/products/best-flexible-solar-panels-camper-van-roof-2.jpg",
+     "rating": 4.4,
+     "reviews": 481
+    },
+    {
+     "name": "Renogy 50W N-Type Solar Panel",
+     "brand": "Renogy",
+     "why": "A compact 50-watt N-type panel that keeps roof footprint small and power draw modest. It suits light users running a few USB devices and lights. It isn't described as flexible, so it doesn't fit a guide built around bendable roof panels.",
+     "best_for": "Best for small vans",
+     "query": "compact 50W flexible solar panel for small camper van",
+     "price": "$54.28",
+     "merchant": "Amazon",
+     "url": "https://www.amazon.com/dp/B07GTH79JP?tag=campervanfinds-20",
+     "image": "/img/products/best-flexible-solar-panels-camper-van-roof-3.jpg",
+     "rating": 4.7,
+     "reviews": 692
+    },
+    {
+     "name": "ECO-WORTHY 200W Solar Panel Kit with 30A Controller",
+     "brand": "ECO-WORTHY",
+     "why": "A 200-watt monocrystalline kit with a 30A PWM controller, aimed at RVs, campers and off-grid setups. It offers a lot of wattage for the money at $229.99, and owners rate it 4.6 out of 5 over 1,200 reviews. It is sold as a panel kit rather than a flexible panel, so it sits outside this guide.",
+     "best_for": "Best high-output panel for big roofs",
+     "query": "200W flexible solar panel 12V for van roof",
+     "price": "$229.99",
+     "merchant": "Amazon",
+     "url": "https://www.amazon.com/dp/B09RZZHHHM?tag=campervanfinds-20",
+     "image": "/img/products/best-flexible-solar-panels-camper-van-roof-4.jpg",
+     "rating": 4.6,
+     "reviews": 1200
+    },
+    {
+     "name": "Renogy 200W ShadowFlux Flexible Solar Panel",
+     "brand": "Renogy",
+     "why": "This 200-watt N-type flexible panel is for vanners who park under trees or deal with patchy cloud and want every bit of headroom. Its 25% high-efficiency cells and larger output give you more to work with when conditions aren't perfect. At $299.99 it is a premium pick, and owners rate it 4.4 out of 5.",
+     "best_for": "Best for shade and partial cloud cover",
+     "query": "flexible solar panel with bypass diodes shade tolerant back contact",
+     "price": "$299.99",
+     "merchant": "Amazon",
+     "url": "https://www.amazon.com/dp/B0HJQQ6RY4?tag=campervanfinds-20",
+     "image": "/img/products/best-flexible-solar-panels-camper-van-roof-5.jpg",
+     "rating": 4.4,
+     "reviews": 481
+    },
+    {
+     "name": "BougeRV Butyl Rubber Mounting Tape, 32.8 Ft",
+     "brand": "BougeRV",
+     "why": "This is a 32.8-foot roll of butyl rubber tape, an installation accessory rather than a solar panel. It can help when fixing a flexible panel to a roof, but it generates no power. It doesn't belong in a panel roundup.",
+     "best_for": "Best for hot climates",
+     "query": "flexible solar panel with rear ventilation mounting spacer for RV roof",
+     "price": "$43.99",
+     "merchant": "Amazon",
+     "url": "https://www.amazon.com/dp/B0D3CXMK55?tag=campervanfinds-20",
+     "image": "/img/products/best-flexible-solar-panels-camper-van-roof-6.jpg",
+     "rating": 4.4,
+     "reviews": 126
+    },
+    {
+     "name": "100W Flexible Solar Panel, 240° Bendable",
+     "brand": null,
+     "why": "A 100-watt ultra-thin panel that bends up to 240°, so it is a sensible fit for vans with rounded or curved roof profiles. At $79.99 it is a low-cost way into flexible solar. Owners rate it 4.5 out of 5, though from a smaller pool of 56 reviews than the big-name rivals.",
+     "best_for": "Best for curved roofs",
+     "query": "ultra thin flexible solar panel for curved roof ETFE",
+     "price": "$79.99",
+     "merchant": "Amazon",
+     "url": "https://www.amazon.com/dp/B0DZCWLH49?tag=campervanfinds-20",
+     "image": "/img/products/best-flexible-solar-panels-camper-van-roof-7.jpg",
+     "rating": 4.5,
+     "reviews": 56
+    },
+    {
+     "name": "Renogy 100W 12V Solar Starter Kit with 30A PWM Controller",
+     "brand": "Renogy",
+     "why": "A 100-watt 12V starter kit with a 30A PWM controller, so a first-time builder gets the key parts in one box. At $159.99, it is well reviewed, with a 4.7 out of 5 rating across 4,000 reviews. It isn't described as flexible, so it falls outside this guide's focus.",
+     "best_for": "Best complete kit for beginners",
+     "query": "flexible solar panel kit with MPPT charge controller and cables for van",
+     "price": "$159.99",
+     "merchant": "Amazon",
+     "url": "https://www.amazon.com/dp/B00BFCNFRM?tag=campervanfinds-20",
+     "image": "/img/products/best-flexible-solar-panels-camper-van-roof-8.jpg",
+     "rating": 4.7,
+     "reviews": 4000
     }
    ]
   }
